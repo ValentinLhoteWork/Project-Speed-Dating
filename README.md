@@ -35,7 +35,7 @@ The dataset also includes questionnaire data gathered from participants at diffe
                 
                 
                 
- ##Documentation               
+ ## Documentation               
                 Speed Dating Data Key
 
 iid: 	unique subject number, group(wave id gender)
@@ -50,7 +50,8 @@ idg: 	subject number within gender, group(id gender)
 condtn:
 	1=limited choice
 	2=extensive choice
-wave:		
+wave:
+
 Wave #	Date	Preference Scale	Variations	# Males	# Females
 1	October 16th ‘02	100 pt alloc.		10	10
 2	October 23rd ‘02
@@ -106,12 +107,15 @@ attr_o: 		rating by partner the night of the event, for all 6 attributes
 
 
 signup/Time1:
+
 [Survey filled out by students that are interested in participating in order to register for the event.]
+
 age:
 
 field:		field of study  
 
 field_cd: 	field coded 
+
 1= Law  
 2= Math
 3= Social Science, Psychologist 
@@ -138,6 +142,7 @@ mn_sat: 	Median SAT score for the undergraduate institution where attended.  			
 tuition: 	Tuition listed for each response to undergrad in Barron’s 25th Edition 			college profile book.
 
 race:
+
 	Black/African American=1
 	European/Caucasian-American=2
 	Latino/Hispanic American=3
